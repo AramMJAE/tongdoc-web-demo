@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#e8e8e8"/>
+  <rect x="100" y="40" width="200" height="200" rx="10" fill="#fff"/>
+  <rect x="120" y="60" width="160" height="25" rx="4" fill="#ee445f"/>
+  <text x="200" y="78" font-family="Arial" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">MANUAL</text>
+  <rect x="130" y="100" width="60" height="60" rx="5" fill="#f0f0f0"/>
+  <rect x="140" y="110" width="40" height="40" fill="#ddd"/>
+  <rect x="210" y="100" width="70" height="8" rx="2" fill="#ddd"/>
+  <rect x="210" y="115" width="60" height="6" rx="1" fill="#e0e0e0"/>
+  <rect x="210" y="128" width="70" height="6" rx="1" fill="#e0e0e0"/>
+  <rect x="130" y="175" width="140" height="6" rx="1" fill="#ddd"/>
+  <rect x="130" y="188" width="120" height="6" rx="1" fill="#ddd"/>
+  <rect x="130" y="201" width="140" height="6" rx="1" fill="#ddd"/>
+  <text x="200" y="275" font-family="Arial" font-size="12" fill="#666" text-anchor="middle">Product Manual</text>
+</svg>

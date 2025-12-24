@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f8f9fa"/>
+  <rect x="80" y="100" width="240" height="150" rx="10" fill="#fff" stroke="#e0e0e0" stroke-width="2"/>
+  <rect x="80" y="60" width="240" height="50" rx="10 10 0 0" fill="#ee445f"/>
+  <text x="200" y="92" font-family="Arial" font-size="20" font-weight="bold" fill="#fff" text-anchor="middle">TONGDOC</text>
+  <rect x="100" y="120" width="80" height="50" rx="5" fill="#f0f0f0"/>
+  <rect x="110" y="130" width="60" height="8" rx="2" fill="#ddd"/>
+  <rect x="110" y="145" width="50" height="8" rx="2" fill="#ddd"/>
+  <rect x="220" y="120" width="80" height="50" rx="5" fill="#f0f0f0"/>
+  <rect x="230" y="130" width="60" height="8" rx="2" fill="#ddd"/>
+  <rect x="230" y="145" width="50" height="8" rx="2" fill="#ddd"/>
+  <rect x="100" y="185" width="200" height="50" rx="5" fill="#f0f0f0"/>
+  <rect x="120" y="200" width="160" height="8" rx="2" fill="#ddd"/>
+  <rect x="140" y="218" width="120" height="8" rx="2" fill="#ddd"/>
+</svg>

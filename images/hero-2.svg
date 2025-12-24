@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f0f0f0"/>
+  <rect x="60" y="60" width="120" height="160" rx="8" fill="#fff" stroke="#e0e0e0" stroke-width="2"/>
+  <rect x="75" y="80" width="90" height="12" rx="2" fill="#303030"/>
+  <rect x="75" y="100" width="80" height="8" rx="2" fill="#ddd"/>
+  <rect x="75" y="115" width="90" height="8" rx="2" fill="#ddd"/>
+  <rect x="75" y="130" width="70" height="8" rx="2" fill="#ddd"/>
+  <path d="M200 130 L220 130" stroke="#ee445f" stroke-width="3" stroke-linecap="round"/>
+  <path d="M208 122 L220 130 L208 138" stroke="#ee445f" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="230" y="60" width="120" height="160" rx="8" fill="#fff" stroke="#ee445f" stroke-width="2"/>
+  <rect x="245" y="80" width="90" height="12" rx="2" fill="#ee445f"/>
+  <rect x="245" y="100" width="80" height="8" rx="2" fill="#ddd"/>
+  <rect x="245" y="115" width="90" height="8" rx="2" fill="#ddd"/>
+  <rect x="245" y="130" width="70" height="8" rx="2" fill="#ddd"/>
+  <text x="110" y="200" font-family="Arial" font-size="10" fill="#666" text-anchor="middle">KO</text>
+  <text x="290" y="200" font-family="Arial" font-size="10" fill="#ee445f" text-anchor="middle">EN</text>
+</svg>

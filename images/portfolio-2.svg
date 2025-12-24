@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#e8e8e8"/>
+  <rect x="40" y="60" width="140" height="180" rx="8" fill="#fff"/>
+  <rect x="55" y="80" width="110" height="12" rx="2" fill="#303030"/>
+  <rect x="55" y="100" width="90" height="6" rx="1" fill="#ddd"/>
+  <rect x="55" y="112" width="100" height="6" rx="1" fill="#ddd"/>
+  <rect x="55" y="124" width="80" height="6" rx="1" fill="#ddd"/>
+  <text x="110" y="160" font-family="Arial" font-size="10" fill="#666" text-anchor="middle">English</text>
+  <path d="M195 150 L210 150 M210 145 L220 150 L210 155" stroke="#ee445f" stroke-width="2" fill="none"/>
+  <rect x="230" y="60" width="140" height="180" rx="8" fill="#fff" stroke="#ee445f" stroke-width="2"/>
+  <rect x="245" y="80" width="110" height="12" rx="2" fill="#ee445f"/>
+  <rect x="245" y="100" width="90" height="6" rx="1" fill="#ddd"/>
+  <rect x="245" y="112" width="100" height="6" rx="1" fill="#ddd"/>
+  <rect x="245" y="124" width="80" height="6" rx="1" fill="#ddd"/>
+  <text x="305" y="160" font-family="Arial" font-size="10" fill="#ee445f" text-anchor="middle">Korean</text>
+  <text x="200" y="275" font-family="Arial" font-size="12" fill="#666" text-anchor="middle">Technical Translation</text>
+</svg>
